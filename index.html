@@ -20,7 +20,7 @@
 </script>
 <style>
 :root{--navy:#041326;--blue:#2864f0;--blue2:#3474f3;--ink:#081225;--muted:#5b6576;--soft:#f7f9fd;--line:#edf0f5;--green:#18c766}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.5;overflow-x:hidden}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{max-width:100%;overflow-x:hidden}body{margin:0;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.5;overflow-x:hidden}
 a{text-decoration:none;color:inherit}img{max-width:100%}
 .header{height:82px;padding:0 max(4vw,20px);display:flex;align-items:center;gap:18px;background:#031021;color:#fff;position:sticky;top:0;z-index:60}
 .logo{display:flex;align-items:center;gap:11px;flex:none}.logoMark{font-size:42px;font-weight:900;font-style:italic;color:#3975ff;text-shadow:8px 2px 0 rgba(71,119,255,.28);line-height:1}
@@ -123,22 +123,22 @@ footer{background:linear-gradient(135deg,#041225,#071a31);color:#fff}
 [dir="rtl"] .eyebrow{letter-spacing:0}
 @media(max-width:1100px){.nav{gap:16px}.nav a{font-size:13px}}
 @media(max-width:900px){
-.header{height:76px;padding:0 18px}.logo b{font-size:17px}.logoMark{font-size:36px}
-.menu{display:block;margin-inline-start:auto}
+.header{height:76px;padding:0 12px;gap:8px;max-width:100vw}.logo{gap:7px;min-width:0}.logo b{font-size:15px}.logoMark{font-size:30px}.logo small{display:none}
+.menu{display:block;margin-inline-start:auto;padding:6px;flex:none}.menu span{width:24px}
 .nav{display:none;position:absolute;top:76px;inset-inline:0;background:#06182e;padding:20px 26px;flex-direction:column;gap:16px}
 .nav.open{display:flex}.nav a{font-size:16px}
-.language{order:3}.language button{padding:6px 7px;font-size:11px}
+.language{order:3;gap:4px}.language button{padding:6px 6px;font-size:11px;white-space:nowrap}
 .hero{grid-template-columns:1fr;padding-top:56px;min-height:0}.visual{height:350px}
 .grid,.whyGrid,.packGrid,.portGrid,.aboutGrid,.formGrid{grid-template-columns:1fr}
 .project{grid-template-columns:1fr}.project .actions{min-width:0}
 .footer{grid-template-columns:1fr;gap:30px}
 .quick{display:none}
-.floats{display:flex;flex-direction:column;gap:12px;position:fixed;inset-inline-end:18px;bottom:20px;z-index:55}
-.floats a{width:58px;height:58px;border-radius:50%;color:#fff;display:grid;place-items:center;font-weight:900;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.floats{display:flex;flex-direction:column;gap:10px;position:fixed;inset-inline-end:14px;bottom:18px;z-index:55}
+.floats a{width:52px;height:52px;border-radius:50%;color:#fff;display:grid;place-items:center;font-weight:900;box-shadow:0 10px 26px rgba(0,0,0,.3)}
 .floats .wa{background:#19cb63;font-size:16px}.floats .call{background:#2475e8;font-size:24px}
 .section{padding:60px 20px}.frow{grid-template-columns:1fr}
 }
-@media(max-width:480px){.hero h1{font-size:38px}.actions .btn{flex:1 1 100%}.card{padding:22px;gap:16px}.icon{width:50px;height:50px;flex-basis:50px}.step{grid-template-columns:70px 1fr;gap:18px}.line{inset-inline-start:31px}.logo small{display:none}}
+@media(max-width:480px){.header{padding:0 10px;gap:6px}.logo b{font-size:14px}.logoMark{font-size:27px}.language button{padding:5px 5px;font-size:10.5px}.hero{padding-inline:20px}.hero .actions{padding-inline-end:66px}.hero h1{font-size:38px}.actions .btn{flex:1 1 100%}.card{padding:22px;gap:16px}.icon{width:50px;height:50px;flex-basis:50px}.step{grid-template-columns:70px 1fr;gap:18px}.line{inset-inline-start:31px}.logo small{display:none}}
 </style>
 </head>
 <body>
